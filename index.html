@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiroStyle - Movie & Anime Search</title>
+    <!-- 読みやすい日本語フォント（Noto Sans JP）を読み込む -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="logo-container">
+                <div class="logo-box"></div>
+                <span class="logo-text">作品<span class="logo-highlight">検索</span></span>
+            </div>
+            <!-- 不要なリンクやボタンを削除 -->
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-band">
+        <div class="hero-content">
+            <h1 class="hero-display">好きな作品を<br>見つけよう</h1>
+            <p class="subtitle">キーワードを入力するだけで、映画やアニメのポスターとあらすじを簡単に検索できます。</p>
+            
+            <div class="search-container">
+                <div class="pill-tabs">
+                    <button class="pill-tab active" data-type="movie">映画</button>
+                    <button class="pill-tab" data-type="anime">アニメ</button>
+                </div>
+                
+                <form id="search-form" class="search-form">
+                    <input type="text" id="search-input" class="text-input" placeholder="映画のタイトルを入力..." required>
+                    <button type="submit" class="button-primary">検索する</button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Decorative elements based on Miro design -->
+        <div class="hero-decor decor-yellow"></div>
+        <div class="hero-decor decor-rose"></div>
+        <div class="hero-decor decor-teal"></div>
+    </header>
+
+    <!-- Results Section -->
+    <main class="results-section">
+        <div class="container">
+            <div id="loading" class="loading-indicator hidden">
+                <div class="spinner"></div>
+                <p>検索しています...</p>
+            </div>
+            <div id="error-message" class="error-message hidden"></div>
+            
+            <div id="results-grid" class="results-grid">
+                <!-- Cards will be populated here -->
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
